@@ -1,0 +1,28 @@
+{
+  "name": "reelsaver",
+  "version": "1.0.0",
+  "description": "Instagram Reels & Videos Downloader - Fast, free, and high quality downloads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "instagram",
+    "reels",
+    "downloader",
+    "video",
+    "stories"
+  ],
+  "author": "jackale2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jackale2/reelsaver"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2"
+  }
+}
